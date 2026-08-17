@@ -1,0 +1,16 @@
+# Vivado generated directories (regenerated on open/synthesis)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Vivado logs and journals
+*.jou
+*.log
+*.str
+*.backup.*
+webtalk*
+
+# Temporary
+*.tmp
